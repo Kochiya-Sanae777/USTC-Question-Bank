@@ -183,6 +183,7 @@
 | **合计** | **149 门课程** | **35,443** | **14,167** | **3,827** | **17,449** | **1,602** | — | **4,133** |
 
 - **100% 含答案与分步解析**。`official` 为原卷/书末标答，`community` 为非官方书面详解，`ai` 为模型或独立推导。
+- **题源可追溯**。单题来源在 `courses/<课号>/questions.jsonl` 的 `source`（`kind` / `ref` / `url` / `rights` / `batch`），每课题源批次汇总在 `meta.json` 的 `batches`；题源不限于也西书架，也包含教材习题、公开课程资料等，详见 [AGENTS.md](AGENTS.md) 与 [NOTICE.md](NOTICE.md)。
 
 <details>
 <summary>展开查看各课程批次明细与已知勘误</summary>
